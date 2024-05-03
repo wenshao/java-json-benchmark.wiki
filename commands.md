@@ -13,3 +13,8 @@
 ```
 ./gradlew build --refresh-dependencies
 ```
+
+* JVM Args
+```
+-Dfastjson2.features=disableReferenceDetect,disableArrayMapping,disableJSONB,disableAutoType
+```

@@ -20,8 +20,8 @@ Serialization.quickbuf_json      thrpt   20  1727.630 ?  9.793  ops/s
 ## 2.0.55
 ```
 Benchmark                           Mode  Cnt     Score    Error  Units
-Deserialization.fastjson           thrpt   20   788.298 ? 22.039  ops/s
-Deserialization.fastjson_features  thrpt   20  1668.960 ?  4.146  ops/s
+Deserialization.fastjson           thrpt   20  1571.885 ? 15.332  ops/s
+Deserialization.fastjson_features  thrpt   20  1660.497 ?  3.215  ops/s
 Deserialization.wast               thrpt   20  1334.896 ?  4.489  ops/s
 ```
 

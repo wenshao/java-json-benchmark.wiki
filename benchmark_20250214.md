@@ -51,7 +51,7 @@ Benchmark                           Mode  Cnt     Score     Error  Units
 Deserialization.fastjson           thrpt   20  2178.039 ? 323.316  ops/s
 Deserialization.fastjson_features  thrpt   20  1834.244 ?   2.132  ops/s
 Deserialization.wast               thrpt   20  2388.518 ?  41.722  ops/s
-``
+```
 
 ## 2.3 c8i
 ### 2.0.55

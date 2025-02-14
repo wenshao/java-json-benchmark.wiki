@@ -43,3 +43,30 @@ Benchmark                  Mode  Cnt     Score     Error  Units
 Deserialization.fastjson  thrpt   20   997.373 ? 248.012  ops/s
 Deserialization.wast      thrpt   20  1535.119 ?   2.847  ops/s
 ```
+
+## 2.2 c8a
+### 2.0.55
+```
+Benchmark                           Mode  Cnt     Score     Error  Units
+Deserialization.fastjson           thrpt   20  2178.039 ? 323.316  ops/s
+Deserialization.fastjson_features  thrpt   20  1834.244 ?   2.132  ops/s
+Deserialization.wast               thrpt   20  2388.518 ?  41.722  ops/s
+``
+
+## 2.3 c8i
+### 2.0.55
+```
+Benchmark                           Mode  Cnt     Score     Error  Units
+Deserialization.fastjson           thrpt   20  1701.724 ? 647.095  ops/s
+Deserialization.fastjson_features  thrpt   20  2518.799 ?   3.464  ops/s
+Deserialization.wast               thrpt   20  2334.419 ?  11.758  ops/s
+```
+
+## 2.4 c8y
+### 2.0.55
+```
+Benchmark                           Mode  Cnt     Score     Error  Units
+Deserialization.fastjson           thrpt   20  1296.744 ? 594.849  ops/s
+Deserialization.fastjson_features  thrpt   20  2218.757 ?  12.511  ops/s
+Deserialization.wast               thrpt   20   273.278 ?   0.741  ops/s
+```
